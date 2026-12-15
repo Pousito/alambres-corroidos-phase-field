@@ -1,0 +1,18 @@
+# Entorno de los cálculos de la memoria (conda-forge).
+name: alambres-pf
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.13
+  - fenics-dolfinx=0.9.0
+  - fenics-basix=0.9.0
+  - fenics-ufl=2024.2.0
+  - fenics-ffcx=0.9.0
+  - petsc=3.24.4
+  - petsc4py=3.24.4
+  - mumps-mpi=5.8.1
+  - gmsh=4.15.2
+  - python-gmsh=4.15.2
+  - numpy=2.5.3
+  - mpi4py=4.1.2
+  - scipy

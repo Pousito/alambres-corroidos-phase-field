@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Mallas, resultados y salidas generadas
+mallas/
+resultados/
+salida_*/
+*.msh
+*.h5
+*.xdmf
+_tmp_*
+mc100_1d_*.json
